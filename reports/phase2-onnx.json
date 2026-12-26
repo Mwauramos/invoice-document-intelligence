@@ -1,0 +1,20 @@
+{
+  "cases": 3,
+  "partition": "prior development",
+  "mode": "offline_exploratory_post_freeze",
+  "backend": "RapidOCR / ONNX Runtime / PP-OCRv5 Latin",
+  "rapidocr": {
+    "correct": 4,
+    "labelled": 11
+  },
+  "tesseract_baseline": {
+    "correct": 1,
+    "labelled": 11
+  },
+  "ocr_regions": 109,
+  "failures": 0,
+  "latency_ms": {
+    "onnx_ms": 7022.933568005101,
+    "baseline_ms": 1814.3607400124893
+  }
+}

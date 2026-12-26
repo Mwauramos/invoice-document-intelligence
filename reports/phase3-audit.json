@@ -1,0 +1,78 @@
+{
+  "documents": 813,
+  "manifest_sha256": "27a3a9d769af0b010a3cad75b3aa5f2e80071f76ab92fec05c54b4ea9ebba0a3",
+  "sources": {
+    "1_Images.zip": {
+      "bytes": 410222137,
+      "publisher_md5": "5109286806b96db32da7d6206051ee61",
+      "local_sha256": "9d734c0e41d88205521574d94d6b6e8b82b8ff73cf4d65a4cca811a7d62826bd"
+    },
+    "2_Annotations_Json.zip": {
+      "bytes": 290214,
+      "publisher_md5": "941deec66609f158cfd7ce5add75a17b",
+      "local_sha256": "213b626de4566b4d9776d3b038a52cbaf4bcca55ec27460c13ca9072f94e2c51"
+    }
+  },
+  "image_formats": {
+    "JPEG": 813
+  },
+  "source_language": "Portuguese per publisher metadata; individual document language not adjudicated",
+  "annotation_present_source_keys": {
+    "date": 802,
+    "total": 812,
+    "invoice_number": 793,
+    "nif_buyer": 696,
+    "iva_amount": 703,
+    "nif_seller": 763,
+    "company": 755,
+    "address": 771
+  },
+  "checksum_valid_tax_reference_counts": {
+    "nif_seller": 522,
+    "nif_buyer": 645
+  },
+  "seller_reference_cluster_count": 262,
+  "largest_seller_reference_counts": [
+    62,
+    36,
+    32,
+    25,
+    22
+  ],
+  "image_dimensions": {
+    "3000x4000": 808,
+    "2448x3264": 5
+  },
+  "contrast_proxy": {
+    "ordinary_contrast": 806,
+    "low_contrast": 7
+  },
+  "phase1_partition_group_counts": {
+    "train": 1,
+    "development": 60,
+    "heldout": 65
+  },
+  "exact_duplicates": 0,
+  "phase2_final_count": 24,
+  "phase3_sample": {
+    "development": {
+      "cases": 14,
+      "groups": 14,
+      "sha256": "20544ab440330265752f2b8fc88a6506a1597e67cea7e986095e22cf89211fa8"
+    },
+    "validation": {
+      "cases": 10,
+      "groups": 10,
+      "sha256": "748f4d23d9635e9333d187f939af62ed493c824950d14fd1d86a72c43a4fdf3e"
+    },
+    "final": {
+      "cases": 28,
+      "groups": 1,
+      "sha256": "ab82a30ce0669a2e0cd07a89ff8b389aa8b4dbd8b0d7c28c3c62cfb4a2f1018e"
+    }
+  },
+  "final_matches_prior_phase2_final": 0,
+  "dev_validation_group_overlap": 0,
+  "dev_final_group_overlap": 0,
+  "validation_final_group_overlap": 0
+}

@@ -1,0 +1,104 @@
+{
+  "application": "invoice-processing",
+  "application_version": "3.0",
+  "benchmark": "cruz-castelli-phase3-validation-subset",
+  "benchmark_version": "v1",
+  "benchmark_sha256": "54a6cd675d2c67d4bb64923181dad956653f0ff8d6549557977333891c48eb2d",
+  "kind": "new",
+  "scenario": "none",
+  "status": "complete",
+  "expected": 6,
+  "evaluated": 6,
+  "task": "invoice",
+  "model": "local pretrained OCR and deterministic ranking",
+  "config": {
+    "variant": "bundled"
+  },
+  "metrics": {
+    "field_accuracy": {
+      "value": 0.5217391304347826,
+      "numerator": 12,
+      "denominator": 23
+    },
+    "total_accuracy": {
+      "value": 0.6666666666666666,
+      "numerator": 4,
+      "denominator": 6
+    },
+    "ocr_recovery": {
+      "value": 0.8695652173913043,
+      "numerator": 20,
+      "denominator": 23
+    },
+    "document_complete": {
+      "value": 0.0,
+      "numerator": 0,
+      "denominator": 6
+    },
+    "error_rate": {
+      "value": 0.0,
+      "numerator": 0,
+      "denominator": 6
+    }
+  },
+  "execution": {
+    "requests": 6,
+    "samples": 6,
+    "median_ms": 3255.019964002713,
+    "p95_ms": 5272.954045998631,
+    "p99_ms": null,
+    "tokens": 0,
+    "token_samples": 6,
+    "cost_usd": 0,
+    "cost_samples": 6,
+    "stages": []
+  },
+  "gates": [
+    {
+      "metric": "completed",
+      "value": "complete",
+      "limit": "complete",
+      "passed": true,
+      "kind": "status"
+    },
+    {
+      "metric": "coverage",
+      "value": 1.0,
+      "limit": 1,
+      "passed": true,
+      "kind": "minimum"
+    },
+    {
+      "metric": "field_accuracy",
+      "value": 0.5217391304347826,
+      "limit": 0.85,
+      "passed": false,
+      "kind": "minimum"
+    },
+    {
+      "metric": "total_accuracy",
+      "value": 0.6666666666666666,
+      "limit": 0.95,
+      "passed": false,
+      "kind": "minimum"
+    },
+    {
+      "metric": "document_complete",
+      "value": 0.0,
+      "limit": 0.6,
+      "passed": false,
+      "kind": "minimum"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.0,
+      "limit": 0.01,
+      "passed": true,
+      "kind": "maximum"
+    }
+  ],
+  "median_stage_ms": {
+    "ocr_ms": 3194.007343496196,
+    "extract_ms": 13.898568002332468
+  }
+}

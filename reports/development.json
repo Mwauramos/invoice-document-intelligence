@@ -1,0 +1,2694 @@
+{
+  "benchmark": "cruz-castelli-6371710-v1",
+  "manifest_sha256": "27a3a9d769af0b010a3cad75b3aa5f2e80071f76ab92fec05c54b4ea9ebba0a3",
+  "partition": "development",
+  "sample_limit": 36,
+  "cases": 36,
+  "mode": "actual_ocr_execution",
+  "runs": [
+    {
+      "configuration": {
+        "method": "baseline",
+        "profile": "gray",
+        "psm": 6
+      },
+      "results": {
+        "documents": 36,
+        "field_metrics": {
+          "date": {
+            "counts": {
+              "missing": 23,
+              "correct": 10,
+              "wrong": 3
+            },
+            "exact": {
+              "numerator": 10,
+              "denominator": 36,
+              "value": 0.2777777777777778
+            },
+            "precision_labelled": {
+              "numerator": 10,
+              "denominator": 13,
+              "value": 0.7692307692307693
+            },
+            "recall": {
+              "numerator": 10,
+              "denominator": 36,
+              "value": 0.2777777777777778
+            },
+            "f1_labelled": {
+              "numerator": 20,
+              "denominator": 49,
+              "value": 0.40816326530612246
+            }
+          },
+          "reference": {
+            "counts": {
+              "missing": 29,
+              "correct": 3,
+              "wrong": 3,
+              "unlabelled_empty": 1
+            },
+            "exact": {
+              "numerator": 3,
+              "denominator": 35,
+              "value": 0.08571428571428572
+            },
+            "precision_labelled": {
+              "numerator": 3,
+              "denominator": 6,
+              "value": 0.5
+            },
+            "recall": {
+              "numerator": 3,
+              "denominator": 35,
+              "value": 0.08571428571428572
+            },
+            "f1_labelled": {
+              "numerator": 6,
+              "denominator": 41,
+              "value": 0.14634146341463414
+            }
+          },
+          "total": {
+            "counts": {
+              "missing": 22,
+              "correct": 10,
+              "wrong": 4
+            },
+            "exact": {
+              "numerator": 10,
+              "denominator": 36,
+              "value": 0.2777777777777778
+            },
+            "precision_labelled": {
+              "numerator": 10,
+              "denominator": 14,
+              "value": 0.7142857142857143
+            },
+            "recall": {
+              "numerator": 10,
+              "denominator": 36,
+              "value": 0.2777777777777778
+            },
+            "f1_labelled": {
+              "numerator": 20,
+              "denominator": 50,
+              "value": 0.4
+            }
+          },
+          "tax": {
+            "counts": {
+              "missing": 26,
+              "unlabelled_empty": 8,
+              "correct": 1,
+              "wrong": 1
+            },
+            "exact": {
+              "numerator": 1,
+              "denominator": 28,
+              "value": 0.03571428571428571
+            },
+            "precision_labelled": {
+              "numerator": 1,
+              "denominator": 2,
+              "value": 0.5
+            },
+            "recall": {
+              "numerator": 1,
+              "denominator": 28,
+              "value": 0.03571428571428571
+            },
+            "f1_labelled": {
+              "numerator": 2,
+              "denominator": 30,
+              "value": 0.06666666666666667
+            }
+          }
+        },
+        "micro_exact": {
+          "numerator": 24,
+          "denominator": 135,
+          "value": 0.17777777777777778
+        },
+        "precision_labelled": {
+          "numerator": 24,
+          "denominator": 35,
+          "value": 0.6857142857142857
+        },
+        "f1_labelled": {
+          "numerator": 48,
+          "denominator": 170,
+          "value": 0.2823529411764706
+        },
+        "complete": {
+          "numerator": 0,
+          "denominator": 36,
+          "value": 0.0
+        },
+        "review_required": {
+          "numerator": 36,
+          "denominator": 36,
+          "value": 1.0
+        },
+        "failed": {
+          "numerator": 0,
+          "denominator": 36,
+          "value": 0.0
+        },
+        "findings": {
+          "required_missing": 97,
+          "header_basis_missing": 14
+        },
+        "latency_ms": {
+          "median": 2925.2341905012145,
+          "p95": 4686.819470000046
+        },
+        "field_evidence_confidence_median": 71.18894295833334,
+        "by_type_ocr_inferred": {
+          "unclassified": {
+            "documents": 22,
+            "field_metrics": {
+              "date": {
+                "counts": {
+                  "missing": 18,
+                  "correct": 2,
+                  "wrong": 2
+                },
+                "exact": {
+                  "numerator": 2,
+                  "denominator": 22,
+                  "value": 0.09090909090909091
+                },
+                "precision_labelled": {
+                  "numerator": 2,
+                  "denominator": 4,
+                  "value": 0.5
+                },
+                "recall": {
+                  "numerator": 2,
+                  "denominator": 22,
+                  "value": 0.09090909090909091
+                },
+                "f1_labelled": {
+                  "numerator": 4,
+                  "denominator": 26,
+                  "value": 0.15384615384615385
+                }
+              },
+              "reference": {
+                "counts": {
+                  "missing": 21,
+                  "unlabelled_empty": 1
+                },
+                "exact": {
+                  "numerator": 0,
+                  "denominator": 21,
+                  "value": 0.0
+                },
+                "precision_labelled": {
+                  "numerator": 0,
+                  "denominator": 0,
+                  "value": null
+                },
+                "recall": {
+                  "numerator": 0,
+                  "denominator": 21,
+                  "value": 0.0
+                },
+                "f1_labelled": {
+                  "numerator": 0,
+                  "denominator": 21,
+                  "value": 0.0
+                }
+              },
+              "total": {
+                "counts": {
+                  "missing": 15,
+                  "correct": 6,
+                  "wrong": 1
+                },
+                "exact": {
+                  "numerator": 6,
+                  "denominator": 22,
+                  "value": 0.2727272727272727
+                },
+                "precision_labelled": {
+                  "numerator": 6,
+                  "denominator": 7,
+                  "value": 0.8571428571428571
+                },
+                "recall": {
+                  "numerator": 6,
+                  "denominator": 22,
+                  "value": 0.2727272727272727
+                },
+                "f1_labelled": {
+                  "numerator": 12,
+                  "denominator": 29,
+                  "value": 0.41379310344827586
+                }
+              },
+              "tax": {
+                "counts": {
+                  "missing": 14,
+                  "unlabelled_empty": 7,
+                  "wrong": 1
+                },
+                "exact": {
+                  "numerator": 0,
+                  "denominator": 15,
+                  "value": 0.0
+                },
+                "precision_labelled": {
+                  "numerator": 0,
+                  "denominator": 1,
+                  "value": 0.0
+                },
+                "recall": {
+                  "numerator": 0,
+                  "denominator": 15,
+                  "value": 0.0
+                },
+                "f1_labelled": {
+                  "numerator": 0,
+                  "denominator": 16,
+                  "value": 0.0
+                }
+              }
+            },
+            "micro_exact": {
+              "numerator": 8,
+              "denominator": 80,
+              "value": 0.1
+            },
+            "precision_labelled": {
+              "numerator": 8,
+              "denominator": 12,
+              "value": 0.6666666666666666
+            },
+            "f1_labelled": {
+              "numerator": 16,
+              "denominator": 92,
+              "value": 0.17391304347826086
+            },
+            "complete": {
+              "numerator": 0,
+              "denominator": 22,
+              "value": 0.0
+            },
+            "review_required": {
+              "numerator": 22,
+              "denominator": 22,
+              "value": 1.0
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 22,
+              "value": 0.0
+            },
+            "findings": {
+              "required_missing": 70,
+              "header_basis_missing": 7
+            },
+            "latency_ms": {
+              "median": 2526.986761000444,
+              "p95": 4020.5738059994474
+            },
+            "field_evidence_confidence_median": 71.998389375
+          },
+          "invoice": {
+            "documents": 11,
+            "field_metrics": {
+              "date": {
+                "counts": {
+                  "correct": 6,
+                  "missing": 4,
+                  "wrong": 1
+                },
+                "exact": {
+                  "numerator": 6,
+                  "denominator": 11,
+                  "value": 0.5454545454545454
+                },
+                "precision_labelled": {
+                  "numerator": 6,
+                  "denominator": 7,
+                  "value": 0.8571428571428571
+                },
+                "recall": {
+                  "numerator": 6,
+                  "denominator": 11,
+                  "value": 0.5454545454545454
+                },
+                "f1_labelled": {
+                  "numerator": 12,
+                  "denominator": 18,
+                  "value": 0.6666666666666666
+                }
+              },
+              "reference": {
+                "counts": {
+                  "correct": 2,
+                  "missing": 6,
+                  "wrong": 3
+                },
+                "exact": {
+                  "numerator": 2,
+                  "denominator": 11,
+                  "value": 0.18181818181818182
+                },
+                "precision_labelled": {
+                  "numerator": 2,
+                  "denominator": 5,
+                  "value": 0.4
+                },
+                "recall": {
+                  "numerator": 2,
+                  "denominator": 11,
+                  "value": 0.18181818181818182
+                },
+                "f1_labelled": {
+                  "numerator": 4,
+                  "denominator": 16,
+                  "value": 0.25
+                }
+              },
+              "total": {
+                "counts": {
+                  "correct": 3,
+                  "missing": 5,
+                  "wrong": 3
+                },
+                "exact": {
+                  "numerator": 3,
+                  "denominator": 11,
+                  "value": 0.2727272727272727
+                },
+                "precision_labelled": {
+                  "numerator": 3,
+                  "denominator": 6,
+                  "value": 0.5
+                },
+                "recall": {
+                  "numerator": 3,
+                  "denominator": 11,
+                  "value": 0.2727272727272727
+                },
+                "f1_labelled": {
+                  "numerator": 6,
+                  "denominator": 17,
+                  "value": 0.35294117647058826
+                }
+              },
+              "tax": {
+                "counts": {
+                  "missing": 10,
+                  "unlabelled_empty": 1
+                },
+                "exact": {
+                  "numerator": 0,
+                  "denominator": 10,
+                  "value": 0.0
+                },
+                "precision_labelled": {
+                  "numerator": 0,
+                  "denominator": 0,
+                  "value": null
+                },
+                "recall": {
+                  "numerator": 0,
+                  "denominator": 10,
+                  "value": 0.0
+                },
+                "f1_labelled": {
+                  "numerator": 0,
+                  "denominator": 10,
+                  "value": 0.0
+                }
+              }
+            },
+            "micro_exact": {
+              "numerator": 11,
+              "denominator": 43,
+              "value": 0.2558139534883721
+            },
+            "precision_labelled": {
+              "numerator": 11,
+              "denominator": 18,
+              "value": 0.6111111111111112
+            },
+            "f1_labelled": {
+              "numerator": 22,
+              "denominator": 61,
+              "value": 0.36065573770491804
+            },
+            "complete": {
+              "numerator": 0,
+              "denominator": 11,
+              "value": 0.0
+            },
+            "review_required": {
+              "numerator": 11,
+              "denominator": 11,
+              "value": 1.0
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 11,
+              "value": 0.0
+            },
+            "findings": {
+              "header_basis_missing": 6,
+              "required_missing": 22
+            },
+            "latency_ms": {
+              "median": 3195.1129249973746,
+              "p95": 5306.70578200079
+            },
+            "field_evidence_confidence_median": 70.85712241666667
+          }
+        },
+        "type_ocr_inferred_counts": {
+          "unclassified": 22,
+          "receipt": 3,
+          "invoice": 11
+        },
+        "by_quality": {
+          "ordinary_contrast": {
+            "documents": 35,
+            "field_metrics": {
+              "date": {
+                "counts": {
+                  "missing": 23,
+                  "correct": 9,
+                  "wrong": 3
+                },
+                "exact": {
+                  "numerator": 9,
+                  "denominator": 35,
+                  "value": 0.2571428571428571
+                },
+                "precision_labelled": {
+                  "numerator": 9,
+                  "denominator": 12,
+                  "value": 0.75
+                },
+                "recall": {
+                  "numerator": 9,
+                  "denominator": 35,
+                  "value": 0.2571428571428571
+                },
+                "f1_labelled": {
+                  "numerator": 18,
+                  "denominator": 47,
+                  "value": 0.3829787234042553
+                }
+              },
+              "reference": {
+                "counts": {
+                  "missing": 29,
+                  "correct": 3,
+                  "wrong": 2,
+                  "unlabelled_empty": 1
+                },
+                "exact": {
+                  "numerator": 3,
+                  "denominator": 34,
+                  "value": 0.08823529411764706
+                },
+                "precision_labelled": {
+                  "numerator": 3,
+                  "denominator": 5,
+                  "value": 0.6
+                },
+                "recall": {
+                  "numerator": 3,
+                  "denominator": 34,
+                  "value": 0.08823529411764706
+                },
+                "f1_labelled": {
+                  "numerator": 6,
+                  "denominator": 39,
+                  "value": 0.15384615384615385
+                }
+              },
+              "total": {
+                "counts": {
+                  "missing": 21,
+                  "correct": 10,
+                  "wrong": 4
+                },
+                "exact": {
+                  "numerator": 10,
+                  "denominator": 35,
+                  "value": 0.2857142857142857
+                },
+                "precision_labelled": {
+                  "numerator": 10,
+                  "denominator": 14,
+                  "value": 0.7142857142857143
+                },
+                "recall": {
+                  "numerator": 10,
+                  "denominator": 35,
+                  "value": 0.2857142857142857
+                },
+                "f1_labelled": {
+                  "numerator": 20,
+                  "denominator": 49,
+                  "value": 0.40816326530612246
+                }
+              },
+              "tax": {
+                "counts": {
+                  "missing": 25,
+                  "unlabelled_empty": 8,
+                  "correct": 1,
+                  "wrong": 1
+                },
+                "exact": {
+                  "numerator": 1,
+                  "denominator": 27,
+                  "value": 0.037037037037037035
+                },
+                "precision_labelled": {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "value": 0.5
+                },
+                "recall": {
+                  "numerator": 1,
+                  "denominator": 27,
+                  "value": 0.037037037037037035
+                },
+                "f1_labelled": {
+                  "numerator": 2,
+                  "denominator": 29,
+                  "value": 0.06896551724137931
+                }
+              }
+            },
+            "micro_exact": {
+              "numerator": 23,
+              "denominator": 131,
+              "value": 0.17557251908396945
+            },
+            "precision_labelled": {
+              "numerator": 23,
+              "denominator": 33,
+              "value": 0.696969696969697
+            },
+            "f1_labelled": {
+              "numerator": 46,
+              "denominator": 164,
+              "value": 0.2804878048780488
+            },
+            "complete": {
+              "numerator": 0,
+              "denominator": 35,
+              "value": 0.0
+            },
+            "review_required": {
+              "numerator": 35,
+              "denominator": 35,
+              "value": 1.0
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 35,
+              "value": 0.0
+            },
+            "findings": {
+              "required_missing": 95,
+              "header_basis_missing": 14
+            },
+            "latency_ms": {
+              "median": 2831.225213001744,
+              "p95": 4686.819470000046
+            },
+            "field_evidence_confidence_median": 71.59366616666668
+          }
+        },
+        "quality_counts": {
+          "ordinary_contrast": 35,
+          "low_contrast": 1
+        },
+        "group_sizes_reported": [],
+        "group_accuracy_by_size": []
+      }
+    },
+    {
+      "configuration": {
+        "method": "layout",
+        "profile": "gray",
+        "psm": 6
+      },
+      "results": {
+        "documents": 36,
+        "field_metrics": {
+          "date": {
+            "counts": {
+              "missing": 23,
+              "correct": 10,
+              "wrong": 3
+            },
+            "exact": {
+              "numerator": 10,
+              "denominator": 36,
+              "value": 0.2777777777777778
+            },
+            "precision_labelled": {
+              "numerator": 10,
+              "denominator": 13,
+              "value": 0.7692307692307693
+            },
+            "recall": {
+              "numerator": 10,
+              "denominator": 36,
+              "value": 0.2777777777777778
+            },
+            "f1_labelled": {
+              "numerator": 20,
+              "denominator": 49,
+              "value": 0.40816326530612246
+            }
+          },
+          "reference": {
+            "counts": {
+              "missing": 29,
+              "correct": 3,
+              "wrong": 3,
+              "unlabelled_empty": 1
+            },
+            "exact": {
+              "numerator": 3,
+              "denominator": 35,
+              "value": 0.08571428571428572
+            },
+            "precision_labelled": {
+              "numerator": 3,
+              "denominator": 6,
+              "value": 0.5
+            },
+            "recall": {
+              "numerator": 3,
+              "denominator": 35,
+              "value": 0.08571428571428572
+            },
+            "f1_labelled": {
+              "numerator": 6,
+              "denominator": 41,
+              "value": 0.14634146341463414
+            }
+          },
+          "total": {
+            "counts": {
+              "missing": 22,
+              "correct": 10,
+              "wrong": 4
+            },
+            "exact": {
+              "numerator": 10,
+              "denominator": 36,
+              "value": 0.2777777777777778
+            },
+            "precision_labelled": {
+              "numerator": 10,
+              "denominator": 14,
+              "value": 0.7142857142857143
+            },
+            "recall": {
+              "numerator": 10,
+              "denominator": 36,
+              "value": 0.2777777777777778
+            },
+            "f1_labelled": {
+              "numerator": 20,
+              "denominator": 50,
+              "value": 0.4
+            }
+          },
+          "tax": {
+            "counts": {
+              "missing": 23,
+              "unlabelled_empty": 8,
+              "correct": 1,
+              "wrong": 4
+            },
+            "exact": {
+              "numerator": 1,
+              "denominator": 28,
+              "value": 0.03571428571428571
+            },
+            "precision_labelled": {
+              "numerator": 1,
+              "denominator": 5,
+              "value": 0.2
+            },
+            "recall": {
+              "numerator": 1,
+              "denominator": 28,
+              "value": 0.03571428571428571
+            },
+            "f1_labelled": {
+              "numerator": 2,
+              "denominator": 33,
+              "value": 0.06060606060606061
+            }
+          }
+        },
+        "micro_exact": {
+          "numerator": 24,
+          "denominator": 135,
+          "value": 0.17777777777777778
+        },
+        "precision_labelled": {
+          "numerator": 24,
+          "denominator": 38,
+          "value": 0.631578947368421
+        },
+        "f1_labelled": {
+          "numerator": 48,
+          "denominator": 173,
+          "value": 0.2774566473988439
+        },
+        "complete": {
+          "numerator": 0,
+          "denominator": 36,
+          "value": 0.0
+        },
+        "review_required": {
+          "numerator": 36,
+          "denominator": 36,
+          "value": 1.0
+        },
+        "failed": {
+          "numerator": 0,
+          "denominator": 36,
+          "value": 0.0
+        },
+        "findings": {
+          "required_missing": 97,
+          "header_basis_missing": 14
+        },
+        "latency_ms": {
+          "median": 2903.6685715018393,
+          "p95": 4844.3394109999645
+        },
+        "field_evidence_confidence_median": 71.998389375,
+        "by_type_ocr_inferred": {
+          "unclassified": {
+            "documents": 22,
+            "field_metrics": {
+              "date": {
+                "counts": {
+                  "missing": 18,
+                  "correct": 2,
+                  "wrong": 2
+                },
+                "exact": {
+                  "numerator": 2,
+                  "denominator": 22,
+                  "value": 0.09090909090909091
+                },
+                "precision_labelled": {
+                  "numerator": 2,
+                  "denominator": 4,
+                  "value": 0.5
+                },
+                "recall": {
+                  "numerator": 2,
+                  "denominator": 22,
+                  "value": 0.09090909090909091
+                },
+                "f1_labelled": {
+                  "numerator": 4,
+                  "denominator": 26,
+                  "value": 0.15384615384615385
+                }
+              },
+              "reference": {
+                "counts": {
+                  "missing": 21,
+                  "unlabelled_empty": 1
+                },
+                "exact": {
+                  "numerator": 0,
+                  "denominator": 21,
+                  "value": 0.0
+                },
+                "precision_labelled": {
+                  "numerator": 0,
+                  "denominator": 0,
+                  "value": null
+                },
+                "recall": {
+                  "numerator": 0,
+                  "denominator": 21,
+                  "value": 0.0
+                },
+                "f1_labelled": {
+                  "numerator": 0,
+                  "denominator": 21,
+                  "value": 0.0
+                }
+              },
+              "total": {
+                "counts": {
+                  "missing": 15,
+                  "correct": 5,
+                  "wrong": 2
+                },
+                "exact": {
+                  "numerator": 5,
+                  "denominator": 22,
+                  "value": 0.22727272727272727
+                },
+                "precision_labelled": {
+                  "numerator": 5,
+                  "denominator": 7,
+                  "value": 0.7142857142857143
+                },
+                "recall": {
+                  "numerator": 5,
+                  "denominator": 22,
+                  "value": 0.22727272727272727
+                },
+                "f1_labelled": {
+                  "numerator": 10,
+                  "denominator": 29,
+                  "value": 0.3448275862068966
+                }
+              },
+              "tax": {
+                "counts": {
+                  "missing": 14,
+                  "unlabelled_empty": 7,
+                  "wrong": 1
+                },
+                "exact": {
+                  "numerator": 0,
+                  "denominator": 15,
+                  "value": 0.0
+                },
+                "precision_labelled": {
+                  "numerator": 0,
+                  "denominator": 1,
+                  "value": 0.0
+                },
+                "recall": {
+                  "numerator": 0,
+                  "denominator": 15,
+                  "value": 0.0
+                },
+                "f1_labelled": {
+                  "numerator": 0,
+                  "denominator": 16,
+                  "value": 0.0
+                }
+              }
+            },
+            "micro_exact": {
+              "numerator": 7,
+              "denominator": 80,
+              "value": 0.0875
+            },
+            "precision_labelled": {
+              "numerator": 7,
+              "denominator": 12,
+              "value": 0.5833333333333334
+            },
+            "f1_labelled": {
+              "numerator": 14,
+              "denominator": 92,
+              "value": 0.15217391304347827
+            },
+            "complete": {
+              "numerator": 0,
+              "denominator": 22,
+              "value": 0.0
+            },
+            "review_required": {
+              "numerator": 22,
+              "denominator": 22,
+              "value": 1.0
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 22,
+              "value": 0.0
+            },
+            "findings": {
+              "required_missing": 70,
+              "header_basis_missing": 7
+            },
+            "latency_ms": {
+              "median": 2659.427627000696,
+              "p95": 4067.12866000089
+            },
+            "field_evidence_confidence_median": 71.998389375
+          },
+          "invoice": {
+            "documents": 11,
+            "field_metrics": {
+              "date": {
+                "counts": {
+                  "correct": 6,
+                  "missing": 4,
+                  "wrong": 1
+                },
+                "exact": {
+                  "numerator": 6,
+                  "denominator": 11,
+                  "value": 0.5454545454545454
+                },
+                "precision_labelled": {
+                  "numerator": 6,
+                  "denominator": 7,
+                  "value": 0.8571428571428571
+                },
+                "recall": {
+                  "numerator": 6,
+                  "denominator": 11,
+                  "value": 0.5454545454545454
+                },
+                "f1_labelled": {
+                  "numerator": 12,
+                  "denominator": 18,
+                  "value": 0.6666666666666666
+                }
+              },
+              "reference": {
+                "counts": {
+                  "correct": 2,
+                  "missing": 6,
+                  "wrong": 3
+                },
+                "exact": {
+                  "numerator": 2,
+                  "denominator": 11,
+                  "value": 0.18181818181818182
+                },
+                "precision_labelled": {
+                  "numerator": 2,
+                  "denominator": 5,
+                  "value": 0.4
+                },
+                "recall": {
+                  "numerator": 2,
+                  "denominator": 11,
+                  "value": 0.18181818181818182
+                },
+                "f1_labelled": {
+                  "numerator": 4,
+                  "denominator": 16,
+                  "value": 0.25
+                }
+              },
+              "total": {
+                "counts": {
+                  "correct": 4,
+                  "missing": 5,
+                  "wrong": 2
+                },
+                "exact": {
+                  "numerator": 4,
+                  "denominator": 11,
+                  "value": 0.36363636363636365
+                },
+                "precision_labelled": {
+                  "numerator": 4,
+                  "denominator": 6,
+                  "value": 0.6666666666666666
+                },
+                "recall": {
+                  "numerator": 4,
+                  "denominator": 11,
+                  "value": 0.36363636363636365
+                },
+                "f1_labelled": {
+                  "numerator": 8,
+                  "denominator": 17,
+                  "value": 0.47058823529411764
+                }
+              },
+              "tax": {
+                "counts": {
+                  "wrong": 1,
+                  "missing": 9,
+                  "unlabelled_empty": 1
+                },
+                "exact": {
+                  "numerator": 0,
+                  "denominator": 10,
+                  "value": 0.0
+                },
+                "precision_labelled": {
+                  "numerator": 0,
+                  "denominator": 1,
+                  "value": 0.0
+                },
+                "recall": {
+                  "numerator": 0,
+                  "denominator": 10,
+                  "value": 0.0
+                },
+                "f1_labelled": {
+                  "numerator": 0,
+                  "denominator": 11,
+                  "value": 0.0
+                }
+              }
+            },
+            "micro_exact": {
+              "numerator": 12,
+              "denominator": 43,
+              "value": 0.27906976744186046
+            },
+            "precision_labelled": {
+              "numerator": 12,
+              "denominator": 19,
+              "value": 0.631578947368421
+            },
+            "f1_labelled": {
+              "numerator": 24,
+              "denominator": 62,
+              "value": 0.3870967741935484
+            },
+            "complete": {
+              "numerator": 0,
+              "denominator": 11,
+              "value": 0.0
+            },
+            "review_required": {
+              "numerator": 11,
+              "denominator": 11,
+              "value": 1.0
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 11,
+              "value": 0.0
+            },
+            "findings": {
+              "header_basis_missing": 6,
+              "required_missing": 22
+            },
+            "latency_ms": {
+              "median": 3209.0074549996643,
+              "p95": 5112.753150999197
+            },
+            "field_evidence_confidence_median": 70.85712241666667
+          }
+        },
+        "type_ocr_inferred_counts": {
+          "unclassified": 22,
+          "receipt": 3,
+          "invoice": 11
+        },
+        "by_quality": {
+          "ordinary_contrast": {
+            "documents": 35,
+            "field_metrics": {
+              "date": {
+                "counts": {
+                  "missing": 23,
+                  "correct": 9,
+                  "wrong": 3
+                },
+                "exact": {
+                  "numerator": 9,
+                  "denominator": 35,
+                  "value": 0.2571428571428571
+                },
+                "precision_labelled": {
+                  "numerator": 9,
+                  "denominator": 12,
+                  "value": 0.75
+                },
+                "recall": {
+                  "numerator": 9,
+                  "denominator": 35,
+                  "value": 0.2571428571428571
+                },
+                "f1_labelled": {
+                  "numerator": 18,
+                  "denominator": 47,
+                  "value": 0.3829787234042553
+                }
+              },
+              "reference": {
+                "counts": {
+                  "missing": 29,
+                  "correct": 3,
+                  "wrong": 2,
+                  "unlabelled_empty": 1
+                },
+                "exact": {
+                  "numerator": 3,
+                  "denominator": 34,
+                  "value": 0.08823529411764706
+                },
+                "precision_labelled": {
+                  "numerator": 3,
+                  "denominator": 5,
+                  "value": 0.6
+                },
+                "recall": {
+                  "numerator": 3,
+                  "denominator": 34,
+                  "value": 0.08823529411764706
+                },
+                "f1_labelled": {
+                  "numerator": 6,
+                  "denominator": 39,
+                  "value": 0.15384615384615385
+                }
+              },
+              "total": {
+                "counts": {
+                  "missing": 21,
+                  "correct": 10,
+                  "wrong": 4
+                },
+                "exact": {
+                  "numerator": 10,
+                  "denominator": 35,
+                  "value": 0.2857142857142857
+                },
+                "precision_labelled": {
+                  "numerator": 10,
+                  "denominator": 14,
+                  "value": 0.7142857142857143
+                },
+                "recall": {
+                  "numerator": 10,
+                  "denominator": 35,
+                  "value": 0.2857142857142857
+                },
+                "f1_labelled": {
+                  "numerator": 20,
+                  "denominator": 49,
+                  "value": 0.40816326530612246
+                }
+              },
+              "tax": {
+                "counts": {
+                  "missing": 22,
+                  "unlabelled_empty": 8,
+                  "correct": 1,
+                  "wrong": 4
+                },
+                "exact": {
+                  "numerator": 1,
+                  "denominator": 27,
+                  "value": 0.037037037037037035
+                },
+                "precision_labelled": {
+                  "numerator": 1,
+                  "denominator": 5,
+                  "value": 0.2
+                },
+                "recall": {
+                  "numerator": 1,
+                  "denominator": 27,
+                  "value": 0.037037037037037035
+                },
+                "f1_labelled": {
+                  "numerator": 2,
+                  "denominator": 32,
+                  "value": 0.0625
+                }
+              }
+            },
+            "micro_exact": {
+              "numerator": 23,
+              "denominator": 131,
+              "value": 0.17557251908396945
+            },
+            "precision_labelled": {
+              "numerator": 23,
+              "denominator": 36,
+              "value": 0.6388888888888888
+            },
+            "f1_labelled": {
+              "numerator": 46,
+              "denominator": 167,
+              "value": 0.2754491017964072
+            },
+            "complete": {
+              "numerator": 0,
+              "denominator": 35,
+              "value": 0.0
+            },
+            "review_required": {
+              "numerator": 35,
+              "denominator": 35,
+              "value": 1.0
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 35,
+              "value": 0.0
+            },
+            "findings": {
+              "required_missing": 95,
+              "header_basis_missing": 14
+            },
+            "latency_ms": {
+              "median": 2858.6081440007547,
+              "p95": 4844.3394109999645
+            },
+            "field_evidence_confidence_median": 73.7500791375
+          }
+        },
+        "quality_counts": {
+          "ordinary_contrast": 35,
+          "low_contrast": 1
+        },
+        "group_sizes_reported": [],
+        "group_accuracy_by_size": []
+      }
+    },
+    {
+      "configuration": {
+        "method": "layout",
+        "profile": "contrast",
+        "psm": 11
+      },
+      "results": {
+        "documents": 36,
+        "field_metrics": {
+          "date": {
+            "counts": {
+              "missing": 31,
+              "correct": 4,
+              "wrong": 1
+            },
+            "exact": {
+              "numerator": 4,
+              "denominator": 36,
+              "value": 0.1111111111111111
+            },
+            "precision_labelled": {
+              "numerator": 4,
+              "denominator": 5,
+              "value": 0.8
+            },
+            "recall": {
+              "numerator": 4,
+              "denominator": 36,
+              "value": 0.1111111111111111
+            },
+            "f1_labelled": {
+              "numerator": 8,
+              "denominator": 41,
+              "value": 0.1951219512195122
+            }
+          },
+          "reference": {
+            "counts": {
+              "missing": 31,
+              "correct": 2,
+              "unlabelled_empty": 1,
+              "wrong": 2
+            },
+            "exact": {
+              "numerator": 2,
+              "denominator": 35,
+              "value": 0.05714285714285714
+            },
+            "precision_labelled": {
+              "numerator": 2,
+              "denominator": 4,
+              "value": 0.5
+            },
+            "recall": {
+              "numerator": 2,
+              "denominator": 35,
+              "value": 0.05714285714285714
+            },
+            "f1_labelled": {
+              "numerator": 4,
+              "denominator": 39,
+              "value": 0.10256410256410256
+            }
+          },
+          "total": {
+            "counts": {
+              "missing": 26,
+              "correct": 5,
+              "wrong": 5
+            },
+            "exact": {
+              "numerator": 5,
+              "denominator": 36,
+              "value": 0.1388888888888889
+            },
+            "precision_labelled": {
+              "numerator": 5,
+              "denominator": 10,
+              "value": 0.5
+            },
+            "recall": {
+              "numerator": 5,
+              "denominator": 36,
+              "value": 0.1388888888888889
+            },
+            "f1_labelled": {
+              "numerator": 10,
+              "denominator": 46,
+              "value": 0.21739130434782608
+            }
+          },
+          "tax": {
+            "counts": {
+              "missing": 23,
+              "unlabelled_empty": 8,
+              "correct": 3,
+              "wrong": 2
+            },
+            "exact": {
+              "numerator": 3,
+              "denominator": 28,
+              "value": 0.10714285714285714
+            },
+            "precision_labelled": {
+              "numerator": 3,
+              "denominator": 5,
+              "value": 0.6
+            },
+            "recall": {
+              "numerator": 3,
+              "denominator": 28,
+              "value": 0.10714285714285714
+            },
+            "f1_labelled": {
+              "numerator": 6,
+              "denominator": 33,
+              "value": 0.18181818181818182
+            }
+          }
+        },
+        "micro_exact": {
+          "numerator": 14,
+          "denominator": 135,
+          "value": 0.1037037037037037
+        },
+        "precision_labelled": {
+          "numerator": 14,
+          "denominator": 24,
+          "value": 0.5833333333333334
+        },
+        "f1_labelled": {
+          "numerator": 28,
+          "denominator": 159,
+          "value": 0.1761006289308176
+        },
+        "complete": {
+          "numerator": 0,
+          "denominator": 36,
+          "value": 0.0
+        },
+        "review_required": {
+          "numerator": 36,
+          "denominator": 36,
+          "value": 1.0
+        },
+        "failed": {
+          "numerator": 0,
+          "denominator": 36,
+          "value": 0.0
+        },
+        "findings": {
+          "required_missing": 114,
+          "header_reconciliation": 1,
+          "header_basis_missing": 9
+        },
+        "latency_ms": {
+          "median": 3314.6911495005043,
+          "p95": 5811.108800000511
+        },
+        "field_evidence_confidence_median": 75.0890105,
+        "by_type_ocr_inferred": {
+          "unclassified": {
+            "documents": 28,
+            "field_metrics": {
+              "date": {
+                "counts": {
+                  "missing": 25,
+                  "correct": 2,
+                  "wrong": 1
+                },
+                "exact": {
+                  "numerator": 2,
+                  "denominator": 28,
+                  "value": 0.07142857142857142
+                },
+                "precision_labelled": {
+                  "numerator": 2,
+                  "denominator": 3,
+                  "value": 0.6666666666666666
+                },
+                "recall": {
+                  "numerator": 2,
+                  "denominator": 28,
+                  "value": 0.07142857142857142
+                },
+                "f1_labelled": {
+                  "numerator": 4,
+                  "denominator": 31,
+                  "value": 0.12903225806451613
+                }
+              },
+              "reference": {
+                "counts": {
+                  "missing": 26,
+                  "unlabelled_empty": 1,
+                  "wrong": 1
+                },
+                "exact": {
+                  "numerator": 0,
+                  "denominator": 27,
+                  "value": 0.0
+                },
+                "precision_labelled": {
+                  "numerator": 0,
+                  "denominator": 1,
+                  "value": 0.0
+                },
+                "recall": {
+                  "numerator": 0,
+                  "denominator": 27,
+                  "value": 0.0
+                },
+                "f1_labelled": {
+                  "numerator": 0,
+                  "denominator": 28,
+                  "value": 0.0
+                }
+              },
+              "total": {
+                "counts": {
+                  "missing": 21,
+                  "wrong": 5,
+                  "correct": 2
+                },
+                "exact": {
+                  "numerator": 2,
+                  "denominator": 28,
+                  "value": 0.07142857142857142
+                },
+                "precision_labelled": {
+                  "numerator": 2,
+                  "denominator": 7,
+                  "value": 0.2857142857142857
+                },
+                "recall": {
+                  "numerator": 2,
+                  "denominator": 28,
+                  "value": 0.07142857142857142
+                },
+                "f1_labelled": {
+                  "numerator": 4,
+                  "denominator": 35,
+                  "value": 0.11428571428571428
+                }
+              },
+              "tax": {
+                "counts": {
+                  "missing": 18,
+                  "unlabelled_empty": 8,
+                  "correct": 2
+                },
+                "exact": {
+                  "numerator": 2,
+                  "denominator": 20,
+                  "value": 0.1
+                },
+                "precision_labelled": {
+                  "numerator": 2,
+                  "denominator": 2,
+                  "value": 1.0
+                },
+                "recall": {
+                  "numerator": 2,
+                  "denominator": 20,
+                  "value": 0.1
+                },
+                "f1_labelled": {
+                  "numerator": 4,
+                  "denominator": 22,
+                  "value": 0.18181818181818182
+                }
+              }
+            },
+            "micro_exact": {
+              "numerator": 6,
+              "denominator": 103,
+              "value": 0.05825242718446602
+            },
+            "precision_labelled": {
+              "numerator": 6,
+              "denominator": 13,
+              "value": 0.46153846153846156
+            },
+            "f1_labelled": {
+              "numerator": 12,
+              "denominator": 116,
+              "value": 0.10344827586206896
+            },
+            "complete": {
+              "numerator": 0,
+              "denominator": 28,
+              "value": 0.0
+            },
+            "review_required": {
+              "numerator": 28,
+              "denominator": 28,
+              "value": 1.0
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 28,
+              "value": 0.0
+            },
+            "findings": {
+              "required_missing": 95,
+              "header_basis_missing": 7
+            },
+            "latency_ms": {
+              "median": 3173.643437001374,
+              "p95": 5811.108800000511
+            },
+            "field_evidence_confidence_median": 73.88010033333333
+          },
+          "invoice": {
+            "documents": 6,
+            "field_metrics": {
+              "date": {
+                "counts": {
+                  "missing": 5,
+                  "correct": 1
+                },
+                "exact": {
+                  "numerator": 1,
+                  "denominator": 6,
+                  "value": 0.16666666666666666
+                },
+                "precision_labelled": {
+                  "numerator": 1,
+                  "denominator": 1,
+                  "value": 1.0
+                },
+                "recall": {
+                  "numerator": 1,
+                  "denominator": 6,
+                  "value": 0.16666666666666666
+                },
+                "f1_labelled": {
+                  "numerator": 2,
+                  "denominator": 7,
+                  "value": 0.2857142857142857
+                }
+              },
+              "reference": {
+                "counts": {
+                  "missing": 4,
+                  "correct": 1,
+                  "wrong": 1
+                },
+                "exact": {
+                  "numerator": 1,
+                  "denominator": 6,
+                  "value": 0.16666666666666666
+                },
+                "precision_labelled": {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "value": 0.5
+                },
+                "recall": {
+                  "numerator": 1,
+                  "denominator": 6,
+                  "value": 0.16666666666666666
+                },
+                "f1_labelled": {
+                  "numerator": 2,
+                  "denominator": 8,
+                  "value": 0.25
+                }
+              },
+              "total": {
+                "counts": {
+                  "missing": 4,
+                  "correct": 2
+                },
+                "exact": {
+                  "numerator": 2,
+                  "denominator": 6,
+                  "value": 0.3333333333333333
+                },
+                "precision_labelled": {
+                  "numerator": 2,
+                  "denominator": 2,
+                  "value": 1.0
+                },
+                "recall": {
+                  "numerator": 2,
+                  "denominator": 6,
+                  "value": 0.3333333333333333
+                },
+                "f1_labelled": {
+                  "numerator": 4,
+                  "denominator": 8,
+                  "value": 0.5
+                }
+              },
+              "tax": {
+                "counts": {
+                  "correct": 1,
+                  "wrong": 1,
+                  "missing": 4
+                },
+                "exact": {
+                  "numerator": 1,
+                  "denominator": 6,
+                  "value": 0.16666666666666666
+                },
+                "precision_labelled": {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "value": 0.5
+                },
+                "recall": {
+                  "numerator": 1,
+                  "denominator": 6,
+                  "value": 0.16666666666666666
+                },
+                "f1_labelled": {
+                  "numerator": 2,
+                  "denominator": 8,
+                  "value": 0.25
+                }
+              }
+            },
+            "micro_exact": {
+              "numerator": 5,
+              "denominator": 24,
+              "value": 0.20833333333333334
+            },
+            "precision_labelled": {
+              "numerator": 5,
+              "denominator": 7,
+              "value": 0.7142857142857143
+            },
+            "f1_labelled": {
+              "numerator": 10,
+              "denominator": 31,
+              "value": 0.3225806451612903
+            },
+            "complete": {
+              "numerator": 0,
+              "denominator": 6,
+              "value": 0.0
+            },
+            "review_required": {
+              "numerator": 6,
+              "denominator": 6,
+              "value": 1.0
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 6,
+              "value": 0.0
+            },
+            "findings": {
+              "required_missing": 16,
+              "header_reconciliation": 1,
+              "header_basis_missing": 1
+            },
+            "latency_ms": {
+              "median": 3776.0037665011623,
+              "p95": 5517.187773999467
+            },
+            "field_evidence_confidence_median": 78.29259904166668
+          }
+        },
+        "type_ocr_inferred_counts": {
+          "unclassified": 28,
+          "invoice": 6,
+          "receipt": 2
+        },
+        "by_quality": {
+          "ordinary_contrast": {
+            "documents": 35,
+            "field_metrics": {
+              "date": {
+                "counts": {
+                  "missing": 30,
+                  "correct": 4,
+                  "wrong": 1
+                },
+                "exact": {
+                  "numerator": 4,
+                  "denominator": 35,
+                  "value": 0.11428571428571428
+                },
+                "precision_labelled": {
+                  "numerator": 4,
+                  "denominator": 5,
+                  "value": 0.8
+                },
+                "recall": {
+                  "numerator": 4,
+                  "denominator": 35,
+                  "value": 0.11428571428571428
+                },
+                "f1_labelled": {
+                  "numerator": 8,
+                  "denominator": 40,
+                  "value": 0.2
+                }
+              },
+              "reference": {
+                "counts": {
+                  "missing": 30,
+                  "correct": 2,
+                  "unlabelled_empty": 1,
+                  "wrong": 2
+                },
+                "exact": {
+                  "numerator": 2,
+                  "denominator": 34,
+                  "value": 0.058823529411764705
+                },
+                "precision_labelled": {
+                  "numerator": 2,
+                  "denominator": 4,
+                  "value": 0.5
+                },
+                "recall": {
+                  "numerator": 2,
+                  "denominator": 34,
+                  "value": 0.058823529411764705
+                },
+                "f1_labelled": {
+                  "numerator": 4,
+                  "denominator": 38,
+                  "value": 0.10526315789473684
+                }
+              },
+              "total": {
+                "counts": {
+                  "missing": 25,
+                  "correct": 5,
+                  "wrong": 5
+                },
+                "exact": {
+                  "numerator": 5,
+                  "denominator": 35,
+                  "value": 0.14285714285714285
+                },
+                "precision_labelled": {
+                  "numerator": 5,
+                  "denominator": 10,
+                  "value": 0.5
+                },
+                "recall": {
+                  "numerator": 5,
+                  "denominator": 35,
+                  "value": 0.14285714285714285
+                },
+                "f1_labelled": {
+                  "numerator": 10,
+                  "denominator": 45,
+                  "value": 0.2222222222222222
+                }
+              },
+              "tax": {
+                "counts": {
+                  "missing": 22,
+                  "unlabelled_empty": 8,
+                  "correct": 3,
+                  "wrong": 2
+                },
+                "exact": {
+                  "numerator": 3,
+                  "denominator": 27,
+                  "value": 0.1111111111111111
+                },
+                "precision_labelled": {
+                  "numerator": 3,
+                  "denominator": 5,
+                  "value": 0.6
+                },
+                "recall": {
+                  "numerator": 3,
+                  "denominator": 27,
+                  "value": 0.1111111111111111
+                },
+                "f1_labelled": {
+                  "numerator": 6,
+                  "denominator": 32,
+                  "value": 0.1875
+                }
+              }
+            },
+            "micro_exact": {
+              "numerator": 14,
+              "denominator": 131,
+              "value": 0.10687022900763359
+            },
+            "precision_labelled": {
+              "numerator": 14,
+              "denominator": 24,
+              "value": 0.5833333333333334
+            },
+            "f1_labelled": {
+              "numerator": 28,
+              "denominator": 155,
+              "value": 0.18064516129032257
+            },
+            "complete": {
+              "numerator": 0,
+              "denominator": 35,
+              "value": 0.0
+            },
+            "review_required": {
+              "numerator": 35,
+              "denominator": 35,
+              "value": 1.0
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 35,
+              "value": 0.0
+            },
+            "findings": {
+              "required_missing": 110,
+              "header_reconciliation": 1,
+              "header_basis_missing": 9
+            },
+            "latency_ms": {
+              "median": 3309.3337950012938,
+              "p95": 5811.108800000511
+            },
+            "field_evidence_confidence_median": 76.64742175
+          }
+        },
+        "quality_counts": {
+          "ordinary_contrast": 35,
+          "low_contrast": 1
+        },
+        "group_sizes_reported": [],
+        "group_accuracy_by_size": []
+      }
+    },
+    {
+      "configuration": {
+        "method": "layout",
+        "profile": "threshold",
+        "psm": 6
+      },
+      "results": {
+        "documents": 36,
+        "field_metrics": {
+          "date": {
+            "counts": {
+              "correct": 14,
+              "missing": 16,
+              "wrong": 6
+            },
+            "exact": {
+              "numerator": 14,
+              "denominator": 36,
+              "value": 0.3888888888888889
+            },
+            "precision_labelled": {
+              "numerator": 14,
+              "denominator": 20,
+              "value": 0.7
+            },
+            "recall": {
+              "numerator": 14,
+              "denominator": 36,
+              "value": 0.3888888888888889
+            },
+            "f1_labelled": {
+              "numerator": 28,
+              "denominator": 56,
+              "value": 0.5
+            }
+          },
+          "reference": {
+            "counts": {
+              "wrong": 8,
+              "missing": 23,
+              "correct": 4,
+              "unlabelled_empty": 1
+            },
+            "exact": {
+              "numerator": 4,
+              "denominator": 35,
+              "value": 0.11428571428571428
+            },
+            "precision_labelled": {
+              "numerator": 4,
+              "denominator": 12,
+              "value": 0.3333333333333333
+            },
+            "recall": {
+              "numerator": 4,
+              "denominator": 35,
+              "value": 0.11428571428571428
+            },
+            "f1_labelled": {
+              "numerator": 8,
+              "denominator": 47,
+              "value": 0.1702127659574468
+            }
+          },
+          "total": {
+            "counts": {
+              "missing": 16,
+              "correct": 16,
+              "wrong": 4
+            },
+            "exact": {
+              "numerator": 16,
+              "denominator": 36,
+              "value": 0.4444444444444444
+            },
+            "precision_labelled": {
+              "numerator": 16,
+              "denominator": 20,
+              "value": 0.8
+            },
+            "recall": {
+              "numerator": 16,
+              "denominator": 36,
+              "value": 0.4444444444444444
+            },
+            "f1_labelled": {
+              "numerator": 32,
+              "denominator": 56,
+              "value": 0.5714285714285714
+            }
+          },
+          "tax": {
+            "counts": {
+              "missing": 23,
+              "unlabelled_empty": 8,
+              "wrong": 5
+            },
+            "exact": {
+              "numerator": 0,
+              "denominator": 28,
+              "value": 0.0
+            },
+            "precision_labelled": {
+              "numerator": 0,
+              "denominator": 5,
+              "value": 0.0
+            },
+            "recall": {
+              "numerator": 0,
+              "denominator": 28,
+              "value": 0.0
+            },
+            "f1_labelled": {
+              "numerator": 0,
+              "denominator": 33,
+              "value": 0.0
+            }
+          }
+        },
+        "micro_exact": {
+          "numerator": 34,
+          "denominator": 135,
+          "value": 0.2518518518518518
+        },
+        "precision_labelled": {
+          "numerator": 34,
+          "denominator": 57,
+          "value": 0.5964912280701754
+        },
+        "f1_labelled": {
+          "numerator": 68,
+          "denominator": 192,
+          "value": 0.3541666666666667
+        },
+        "complete": {
+          "numerator": 0,
+          "denominator": 36,
+          "value": 0.0
+        },
+        "review_required": {
+          "numerator": 36,
+          "denominator": 36,
+          "value": 1.0
+        },
+        "failed": {
+          "numerator": 1,
+          "denominator": 36,
+          "value": 0.027777777777777776
+        },
+        "findings": {
+          "required_missing": 66,
+          "header_basis_missing": 20,
+          "processing_ValidationError": 1
+        },
+        "latency_ms": {
+          "median": 4844.388317000266,
+          "p95": 11079.167218998919
+        },
+        "field_evidence_confidence_median": 67.08649991666667,
+        "by_type_ocr_inferred": {
+          "invoice": {
+            "documents": 14,
+            "field_metrics": {
+              "date": {
+                "counts": {
+                  "correct": 7,
+                  "missing": 5,
+                  "wrong": 2
+                },
+                "exact": {
+                  "numerator": 7,
+                  "denominator": 14,
+                  "value": 0.5
+                },
+                "precision_labelled": {
+                  "numerator": 7,
+                  "denominator": 9,
+                  "value": 0.7777777777777778
+                },
+                "recall": {
+                  "numerator": 7,
+                  "denominator": 14,
+                  "value": 0.5
+                },
+                "f1_labelled": {
+                  "numerator": 14,
+                  "denominator": 23,
+                  "value": 0.6086956521739131
+                }
+              },
+              "reference": {
+                "counts": {
+                  "wrong": 6,
+                  "correct": 3,
+                  "missing": 5
+                },
+                "exact": {
+                  "numerator": 3,
+                  "denominator": 14,
+                  "value": 0.21428571428571427
+                },
+                "precision_labelled": {
+                  "numerator": 3,
+                  "denominator": 9,
+                  "value": 0.3333333333333333
+                },
+                "recall": {
+                  "numerator": 3,
+                  "denominator": 14,
+                  "value": 0.21428571428571427
+                },
+                "f1_labelled": {
+                  "numerator": 6,
+                  "denominator": 23,
+                  "value": 0.2608695652173913
+                }
+              },
+              "total": {
+                "counts": {
+                  "missing": 5,
+                  "correct": 6,
+                  "wrong": 3
+                },
+                "exact": {
+                  "numerator": 6,
+                  "denominator": 14,
+                  "value": 0.42857142857142855
+                },
+                "precision_labelled": {
+                  "numerator": 6,
+                  "denominator": 9,
+                  "value": 0.6666666666666666
+                },
+                "recall": {
+                  "numerator": 6,
+                  "denominator": 14,
+                  "value": 0.42857142857142855
+                },
+                "f1_labelled": {
+                  "numerator": 12,
+                  "denominator": 23,
+                  "value": 0.5217391304347826
+                }
+              },
+              "tax": {
+                "counts": {
+                  "missing": 11,
+                  "wrong": 2,
+                  "unlabelled_empty": 1
+                },
+                "exact": {
+                  "numerator": 0,
+                  "denominator": 13,
+                  "value": 0.0
+                },
+                "precision_labelled": {
+                  "numerator": 0,
+                  "denominator": 2,
+                  "value": 0.0
+                },
+                "recall": {
+                  "numerator": 0,
+                  "denominator": 13,
+                  "value": 0.0
+                },
+                "f1_labelled": {
+                  "numerator": 0,
+                  "denominator": 15,
+                  "value": 0.0
+                }
+              }
+            },
+            "micro_exact": {
+              "numerator": 16,
+              "denominator": 55,
+              "value": 0.2909090909090909
+            },
+            "precision_labelled": {
+              "numerator": 16,
+              "denominator": 29,
+              "value": 0.5517241379310345
+            },
+            "f1_labelled": {
+              "numerator": 32,
+              "denominator": 84,
+              "value": 0.38095238095238093
+            },
+            "complete": {
+              "numerator": 0,
+              "denominator": 14,
+              "value": 0.0
+            },
+            "review_required": {
+              "numerator": 14,
+              "denominator": 14,
+              "value": 1.0
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 14,
+              "value": 0.0
+            },
+            "findings": {
+              "required_missing": 20,
+              "header_basis_missing": 9
+            },
+            "latency_ms": {
+              "median": 5833.698730497417,
+              "p95": 11079.167218998919
+            },
+            "field_evidence_confidence_median": 53.206295986111115
+          },
+          "unclassified": {
+            "documents": 17,
+            "field_metrics": {
+              "date": {
+                "counts": {
+                  "missing": 9,
+                  "correct": 5,
+                  "wrong": 3
+                },
+                "exact": {
+                  "numerator": 5,
+                  "denominator": 17,
+                  "value": 0.29411764705882354
+                },
+                "precision_labelled": {
+                  "numerator": 5,
+                  "denominator": 8,
+                  "value": 0.625
+                },
+                "recall": {
+                  "numerator": 5,
+                  "denominator": 17,
+                  "value": 0.29411764705882354
+                },
+                "f1_labelled": {
+                  "numerator": 10,
+                  "denominator": 25,
+                  "value": 0.4
+                }
+              },
+              "reference": {
+                "counts": {
+                  "missing": 16,
+                  "unlabelled_empty": 1
+                },
+                "exact": {
+                  "numerator": 0,
+                  "denominator": 16,
+                  "value": 0.0
+                },
+                "precision_labelled": {
+                  "numerator": 0,
+                  "denominator": 0,
+                  "value": null
+                },
+                "recall": {
+                  "numerator": 0,
+                  "denominator": 16,
+                  "value": 0.0
+                },
+                "f1_labelled": {
+                  "numerator": 0,
+                  "denominator": 16,
+                  "value": 0.0
+                }
+              },
+              "total": {
+                "counts": {
+                  "missing": 10,
+                  "correct": 6,
+                  "wrong": 1
+                },
+                "exact": {
+                  "numerator": 6,
+                  "denominator": 17,
+                  "value": 0.35294117647058826
+                },
+                "precision_labelled": {
+                  "numerator": 6,
+                  "denominator": 7,
+                  "value": 0.8571428571428571
+                },
+                "recall": {
+                  "numerator": 6,
+                  "denominator": 17,
+                  "value": 0.35294117647058826
+                },
+                "f1_labelled": {
+                  "numerator": 12,
+                  "denominator": 24,
+                  "value": 0.5
+                }
+              },
+              "tax": {
+                "counts": {
+                  "missing": 9,
+                  "unlabelled_empty": 7,
+                  "wrong": 1
+                },
+                "exact": {
+                  "numerator": 0,
+                  "denominator": 10,
+                  "value": 0.0
+                },
+                "precision_labelled": {
+                  "numerator": 0,
+                  "denominator": 1,
+                  "value": 0.0
+                },
+                "recall": {
+                  "numerator": 0,
+                  "denominator": 10,
+                  "value": 0.0
+                },
+                "f1_labelled": {
+                  "numerator": 0,
+                  "denominator": 11,
+                  "value": 0.0
+                }
+              }
+            },
+            "micro_exact": {
+              "numerator": 11,
+              "denominator": 60,
+              "value": 0.18333333333333332
+            },
+            "precision_labelled": {
+              "numerator": 11,
+              "denominator": 16,
+              "value": 0.6875
+            },
+            "f1_labelled": {
+              "numerator": 22,
+              "denominator": 76,
+              "value": 0.2894736842105263
+            },
+            "complete": {
+              "numerator": 0,
+              "denominator": 17,
+              "value": 0.0
+            },
+            "review_required": {
+              "numerator": 17,
+              "denominator": 17,
+              "value": 1.0
+            },
+            "failed": {
+              "numerator": 1,
+              "denominator": 17,
+              "value": 0.058823529411764705
+            },
+            "findings": {
+              "required_missing": 41,
+              "header_basis_missing": 7,
+              "processing_ValidationError": 1
+            },
+            "latency_ms": {
+              "median": 4133.565356001782,
+              "p95": 12328.809470000124
+            },
+            "field_evidence_confidence_median": 69.98995468055556
+          },
+          "receipt": {
+            "documents": 5,
+            "field_metrics": {
+              "date": {
+                "counts": {
+                  "correct": 2,
+                  "missing": 2,
+                  "wrong": 1
+                },
+                "exact": {
+                  "numerator": 2,
+                  "denominator": 5,
+                  "value": 0.4
+                },
+                "precision_labelled": {
+                  "numerator": 2,
+                  "denominator": 3,
+                  "value": 0.6666666666666666
+                },
+                "recall": {
+                  "numerator": 2,
+                  "denominator": 5,
+                  "value": 0.4
+                },
+                "f1_labelled": {
+                  "numerator": 4,
+                  "denominator": 8,
+                  "value": 0.5
+                }
+              },
+              "reference": {
+                "counts": {
+                  "wrong": 2,
+                  "missing": 2,
+                  "correct": 1
+                },
+                "exact": {
+                  "numerator": 1,
+                  "denominator": 5,
+                  "value": 0.2
+                },
+                "precision_labelled": {
+                  "numerator": 1,
+                  "denominator": 3,
+                  "value": 0.3333333333333333
+                },
+                "recall": {
+                  "numerator": 1,
+                  "denominator": 5,
+                  "value": 0.2
+                },
+                "f1_labelled": {
+                  "numerator": 2,
+                  "denominator": 8,
+                  "value": 0.25
+                }
+              },
+              "total": {
+                "counts": {
+                  "correct": 4,
+                  "missing": 1
+                },
+                "exact": {
+                  "numerator": 4,
+                  "denominator": 5,
+                  "value": 0.8
+                },
+                "precision_labelled": {
+                  "numerator": 4,
+                  "denominator": 4,
+                  "value": 1.0
+                },
+                "recall": {
+                  "numerator": 4,
+                  "denominator": 5,
+                  "value": 0.8
+                },
+                "f1_labelled": {
+                  "numerator": 8,
+                  "denominator": 9,
+                  "value": 0.8888888888888888
+                }
+              },
+              "tax": {
+                "counts": {
+                  "missing": 3,
+                  "wrong": 2
+                },
+                "exact": {
+                  "numerator": 0,
+                  "denominator": 5,
+                  "value": 0.0
+                },
+                "precision_labelled": {
+                  "numerator": 0,
+                  "denominator": 2,
+                  "value": 0.0
+                },
+                "recall": {
+                  "numerator": 0,
+                  "denominator": 5,
+                  "value": 0.0
+                },
+                "f1_labelled": {
+                  "numerator": 0,
+                  "denominator": 7,
+                  "value": 0.0
+                }
+              }
+            },
+            "micro_exact": {
+              "numerator": 7,
+              "denominator": 20,
+              "value": 0.35
+            },
+            "precision_labelled": {
+              "numerator": 7,
+              "denominator": 12,
+              "value": 0.5833333333333334
+            },
+            "f1_labelled": {
+              "numerator": 14,
+              "denominator": 32,
+              "value": 0.4375
+            },
+            "complete": {
+              "numerator": 0,
+              "denominator": 5,
+              "value": 0.0
+            },
+            "review_required": {
+              "numerator": 5,
+              "denominator": 5,
+              "value": 1.0
+            },
+            "failed": {
+              "numerator": 0,
+              "denominator": 5,
+              "value": 0.0
+            },
+            "findings": {
+              "header_basis_missing": 4,
+              "required_missing": 5
+            },
+            "latency_ms": {
+              "median": 4823.727617997065,
+              "p95": 7151.9549859986
+            },
+            "field_evidence_confidence_median": 67.60947266666668
+          }
+        },
+        "type_ocr_inferred_counts": {
+          "invoice": 14,
+          "unclassified": 17,
+          "receipt": 5
+        },
+        "by_quality": {
+          "ordinary_contrast": {
+            "documents": 35,
+            "field_metrics": {
+              "date": {
+                "counts": {
+                  "correct": 13,
+                  "missing": 16,
+                  "wrong": 6
+                },
+                "exact": {
+                  "numerator": 13,
+                  "denominator": 35,
+                  "value": 0.37142857142857144
+                },
+                "precision_labelled": {
+                  "numerator": 13,
+                  "denominator": 19,
+                  "value": 0.6842105263157895
+                },
+                "recall": {
+                  "numerator": 13,
+                  "denominator": 35,
+                  "value": 0.37142857142857144
+                },
+                "f1_labelled": {
+                  "numerator": 26,
+                  "denominator": 54,
+                  "value": 0.48148148148148145
+                }
+              },
+              "reference": {
+                "counts": {
+                  "wrong": 8,
+                  "missing": 22,
+                  "correct": 4,
+                  "unlabelled_empty": 1
+                },
+                "exact": {
+                  "numerator": 4,
+                  "denominator": 34,
+                  "value": 0.11764705882352941
+                },
+                "precision_labelled": {
+                  "numerator": 4,
+                  "denominator": 12,
+                  "value": 0.3333333333333333
+                },
+                "recall": {
+                  "numerator": 4,
+                  "denominator": 34,
+                  "value": 0.11764705882352941
+                },
+                "f1_labelled": {
+                  "numerator": 8,
+                  "denominator": 46,
+                  "value": 0.17391304347826086
+                }
+              },
+              "total": {
+                "counts": {
+                  "missing": 16,
+                  "correct": 15,
+                  "wrong": 4
+                },
+                "exact": {
+                  "numerator": 15,
+                  "denominator": 35,
+                  "value": 0.42857142857142855
+                },
+                "precision_labelled": {
+                  "numerator": 15,
+                  "denominator": 19,
+                  "value": 0.7894736842105263
+                },
+                "recall": {
+                  "numerator": 15,
+                  "denominator": 35,
+                  "value": 0.42857142857142855
+                },
+                "f1_labelled": {
+                  "numerator": 30,
+                  "denominator": 54,
+                  "value": 0.5555555555555556
+                }
+              },
+              "tax": {
+                "counts": {
+                  "missing": 22,
+                  "unlabelled_empty": 8,
+                  "wrong": 5
+                },
+                "exact": {
+                  "numerator": 0,
+                  "denominator": 27,
+                  "value": 0.0
+                },
+                "precision_labelled": {
+                  "numerator": 0,
+                  "denominator": 5,
+                  "value": 0.0
+                },
+                "recall": {
+                  "numerator": 0,
+                  "denominator": 27,
+                  "value": 0.0
+                },
+                "f1_labelled": {
+                  "numerator": 0,
+                  "denominator": 32,
+                  "value": 0.0
+                }
+              }
+            },
+            "micro_exact": {
+              "numerator": 32,
+              "denominator": 131,
+              "value": 0.24427480916030533
+            },
+            "precision_labelled": {
+              "numerator": 32,
+              "denominator": 55,
+              "value": 0.5818181818181818
+            },
+            "f1_labelled": {
+              "numerator": 64,
+              "denominator": 186,
+              "value": 0.34408602150537637
+            },
+            "complete": {
+              "numerator": 0,
+              "denominator": 35,
+              "value": 0.0
+            },
+            "review_required": {
+              "numerator": 35,
+              "denominator": 35,
+              "value": 1.0
+            },
+            "failed": {
+              "numerator": 1,
+              "denominator": 35,
+              "value": 0.02857142857142857
+            },
+            "findings": {
+              "required_missing": 64,
+              "header_basis_missing": 19,
+              "processing_ValidationError": 1
+            },
+            "latency_ms": {
+              "median": 4865.049016003468,
+              "p95": 11079.167218998919
+            },
+            "field_evidence_confidence_median": 66.59548466666666
+          }
+        },
+        "quality_counts": {
+          "ordinary_contrast": 35,
+          "low_contrast": 1
+        },
+        "group_sizes_reported": [],
+        "group_accuracy_by_size": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Corpus provenance
+
+Francisco Cruz and Mauro Castelli, *Dataset of invoices and receipts including annotation of relevant fields*, deposited 21 March 2022. The [official Zenodo record](https://doi.org/10.5281/zenodo.6371710) identifies the license as [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and access as open. Attribution and source metadata accompany the aggregate reports.
+
+The repository locks the publisher-provided archive lengths and MD5 checksums for download integrity and records locally verified SHA-256 values. The manifest records anonymous document ID, source, image checksum, dimensions, language, available annotation, processing status and partition. The manifest and archive member names are private. The file does not contain seller or buyer tax IDs, contact information or private corporate addresses. A seller identifier is read transiently to group documents before it is dropped. No DocILE data was used.
+
+The archive contains photographed Portuguese documents. Eight source annotation keys include the seller name and address, two tax identifiers, invoice date, invoice reference, invoice total and tax amount. This project limits benchmark fields to the date, reference, total and tax. The source annotations do not mark document type, whether a label is truly absent, or item rows. The project reports separately by OCR-inferred invoice, receipt and unknown labels where group sizes permit. These are descriptive strata and cannot substitute for ground truth classification.
+
+Private account, address, bank and tax identification details can appear in the source images. Offline OCR handles the images inside the private workspace. The extraction stage drops lines matching sensitive categories, and the public demo and screenshots use only a synthetic fixture. No raw image, full OCR text, annotation JSON, production transaction or private database is included in the release.

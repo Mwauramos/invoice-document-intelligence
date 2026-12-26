@@ -1,0 +1,23 @@
+{
+  "mode": "independent_programmatic_reference_check",
+  "human_review": false,
+  "records": 813,
+  "field_counts": {
+    "date": {
+      "agreement": 801,
+      "both_unavailable": 12
+    },
+    "reference": {
+      "agreement": 793,
+      "both_unavailable": 20
+    },
+    "total": {
+      "agreement": 810,
+      "both_unavailable": 3
+    },
+    "tax": {
+      "both_unavailable": 121,
+      "agreement": 692
+    }
+  }
+}

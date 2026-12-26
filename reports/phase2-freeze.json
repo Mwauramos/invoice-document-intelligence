@@ -1,0 +1,15 @@
+{
+  "manifest_sha256": "27a3a9d769af0b010a3cad75b3aa5f2e80071f76ab92fec05c54b4ea9ebba0a3",
+  "final_sample_sha256": "b73b68e451ac596053d217f217e28372824ef5b5540409bd1c8ced400bb86238",
+  "selected": "adaptive_deskew",
+  "config": {
+    "profile": "adaptive",
+    "target": 2400,
+    "orient": true,
+    "deskew": true,
+    "psm": 6
+  },
+  "selection": "best normalized exact on development only",
+  "untouched_final_pool_partition": "phase1 train",
+  "sample_policy": "24 earliest seeded SHA-256 ranks, no image quality exclusions"
+}

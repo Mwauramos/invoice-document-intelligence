@@ -1,0 +1,4 @@
+ARG BASE=zenik-invoice:phase3-checks
+FROM ${BASE}
+COPY requirements-ocr.txt .
+RUN python -m pip install --user -r requirements-ocr.txt && python -m pip check

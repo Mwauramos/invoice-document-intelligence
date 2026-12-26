@@ -1,0 +1,72 @@
+{
+  "annotations": 813,
+  "contrast": {
+    "low_contrast": 7,
+    "ordinary_contrast": 806
+  },
+  "exact_duplicate_files": 0,
+  "field_labels": [
+    "date",
+    "reference",
+    "total",
+    "tax"
+  ],
+  "group_count": 126,
+  "height_px": [
+    3264,
+    4000,
+    4000
+  ],
+  "images": 813,
+  "largest_groups": [
+    654,
+    5,
+    4,
+    3,
+    3
+  ],
+  "line_item_labels_available": false,
+  "manifest_sha256": "27a3a9d769af0b010a3cad75b3aa5f2e80071f76ab92fec05c54b4ea9ebba0a3",
+  "paired": 813,
+  "partitions": {
+    "development": 77,
+    "heldout": 82,
+    "train": 654
+  },
+  "perceptual_candidate_pairs": 2210,
+  "references": {
+    "date": 801,
+    "reference": 793,
+    "tax": 692,
+    "total": 810,
+    "unparsed_date": 1,
+    "unparsed_tax": 11,
+    "unparsed_total": 2
+  },
+  "skew_bins": {
+    "-6": 287,
+    "-3": 57,
+    "0": 222,
+    "3": 17,
+    "6": 230
+  },
+  "source": "cruz-castelli-6371710-v1",
+  "sources": {
+    "1_Images.zip": {
+      "bytes": 410222137,
+      "local_sha256": "9d734c0e41d88205521574d94d6b6e8b82b8ff73cf4d65a4cca811a7d62826bd",
+      "publisher_md5": "5109286806b96db32da7d6206051ee61"
+    },
+    "2_Annotations_Json.zip": {
+      "bytes": 290214,
+      "local_sha256": "213b626de4566b4d9776d3b038a52cbaf4bcca55ec27460c13ca9072f94e2c51",
+      "publisher_md5": "941deec66609f158cfd7ce5add75a17b"
+    }
+  },
+  "type_labels_available": false,
+  "width_px": [
+    2448,
+    3000,
+    3000
+  ]
+}

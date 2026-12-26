@@ -1,0 +1,8 @@
+{
+  "manifest": "27a3a9d769af0b010a3cad75b3aa5f2e80071f76ab92fec05c54b4ea9ebba0a3",
+  "final_sample_sha256": "ab82a30ce0669a2e0cd07a89ff8b389aa8b4dbd8b0d7c28c3c62cfb4a2f1018e",
+  "selected": "bundled",
+  "entry_point_sha256": "c8c4ea032f0235812a40bf2ff1ea056ce18fb15b772f453f74e85d3c7c4d883f",
+  "selection": "highest normalized field match on development; OCR recovery breaks ties",
+  "sample_policy": "14 distinct historical-test layout groups for development; 10 documents from other historical-test groups for validation; 28 unscored train documents excluding the 24 Phase 2 final examples"
+}

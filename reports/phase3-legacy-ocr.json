@@ -1,0 +1,66 @@
+{
+  "sample": "20544ab440330265752f2b8fc88a6506a1597e67cea7e986095e22cf89211fa8",
+  "cases": 14,
+  "scope": "Expected normalized value recoverable in OCR alone, before extraction.",
+  "mode": "actual_local_execution",
+  "results": {
+    "phase1_baseline": {
+      "overall": {
+        "numerator": 11,
+        "denominator": 48,
+        "value": 0.22916666666666666
+      },
+      "fields": {
+        "date": {
+          "numerator": 2,
+          "denominator": 13,
+          "value": 0.15384615384615385
+        },
+        "total": {
+          "numerator": 6,
+          "denominator": 14,
+          "value": 0.42857142857142855
+        },
+        "tax": {
+          "numerator": 1,
+          "denominator": 8,
+          "value": 0.125
+        },
+        "reference": {
+          "numerator": 2,
+          "denominator": 13,
+          "value": 0.15384615384615385
+        }
+      }
+    },
+    "phase1_layout": {
+      "overall": {
+        "numerator": 17,
+        "denominator": 48,
+        "value": 0.3541666666666667
+      },
+      "fields": {
+        "date": {
+          "numerator": 5,
+          "denominator": 13,
+          "value": 0.38461538461538464
+        },
+        "total": {
+          "numerator": 9,
+          "denominator": 14,
+          "value": 0.6428571428571429
+        },
+        "tax": {
+          "numerator": 1,
+          "denominator": 8,
+          "value": 0.125
+        },
+        "reference": {
+          "numerator": 2,
+          "denominator": 13,
+          "value": 0.15384615384615385
+        }
+      }
+    }
+  }
+}

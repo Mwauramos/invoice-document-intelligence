@@ -1,0 +1,136 @@
+{
+  "benchmark": "cruz-castelli-6371710-v1",
+  "manifest_sha256": "27a3a9d769af0b010a3cad75b3aa5f2e80071f76ab92fec05c54b4ea9ebba0a3",
+  "mode": "actual_ocr_execution",
+  "cases": 8,
+  "metrics": {
+    "field_accuracy": {
+      "value": 0.3793103448275862,
+      "numerator": 11,
+      "denominator": 29
+    },
+    "document_complete": {
+      "value": 0.0,
+      "numerator": 0,
+      "denominator": 8
+    },
+    "schema_validity": {
+      "value": 1.0,
+      "numerator": 8,
+      "denominator": 8
+    },
+    "error_rate": {
+      "value": 0.0,
+      "numerator": 0,
+      "denominator": 8
+    },
+    "required_total_present": {
+      "value": 0.5,
+      "numerator": 4,
+      "denominator": 8
+    },
+    "total_correct_when_labelled": {
+      "value": 0.5,
+      "numerator": 4,
+      "denominator": 8
+    }
+  },
+  "execution": {
+    "requests": 8,
+    "samples": 8,
+    "median_ms": 2160.6713380024303,
+    "p95_ms": 3041.053376000491,
+    "p99_ms": null,
+    "tokens": 0,
+    "token_samples": 8,
+    "cost_usd": 0.0,
+    "cost_samples": 8,
+    "stages": [
+      {
+        "operation": "ingestion",
+        "count": 8,
+        "median_ms": 77.40268449999999
+      },
+      {
+        "operation": "ocr_and_extraction",
+        "count": 8,
+        "median_ms": 2032.8972045
+      },
+      {
+        "operation": "validation",
+        "count": 8,
+        "median_ms": 0.0641915
+      }
+    ]
+  },
+  "gates": [
+    {
+      "metric": "completed",
+      "value": "complete",
+      "limit": "complete",
+      "passed": true,
+      "kind": "status"
+    },
+    {
+      "metric": "coverage",
+      "value": 1.0,
+      "limit": 1,
+      "passed": true,
+      "kind": "minimum"
+    },
+    {
+      "metric": "schema_validity",
+      "value": 1.0,
+      "limit": 1,
+      "passed": true,
+      "kind": "minimum"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.0,
+      "limit": 0,
+      "passed": true,
+      "kind": "maximum"
+    },
+    {
+      "metric": "required_total_present",
+      "value": 0.5,
+      "limit": 1,
+      "passed": false,
+      "kind": "minimum"
+    },
+    {
+      "metric": "total_correct_when_labelled",
+      "value": 0.5,
+      "limit": 1,
+      "passed": false,
+      "kind": "minimum"
+    }
+  ],
+  "controls": [
+    {
+      "scenario": "missing_total",
+      "mode": "controlled_fault_injection",
+      "failed_gates": [
+        "required_total_present",
+        "total_correct_when_labelled"
+      ]
+    },
+    {
+      "scenario": "incorrect_total",
+      "mode": "controlled_fault_injection",
+      "failed_gates": [
+        "total_correct_when_labelled"
+      ]
+    },
+    {
+      "scenario": "malformed_output",
+      "mode": "controlled_fault_injection",
+      "failed_gates": [
+        "schema_validity",
+        "required_total_present",
+        "total_correct_when_labelled"
+      ]
+    }
+  ]
+}

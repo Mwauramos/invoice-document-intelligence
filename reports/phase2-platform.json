@@ -1,0 +1,107 @@
+{
+  "kind": "new",
+  "scenario": "none",
+  "status": "complete",
+  "started": "2026-12-26T11:07:00.960550+00:00",
+  "completed": "2026-12-26T11:07:40.201495+00:00",
+  "application": "invoice-processing",
+  "application_version": "2.0",
+  "benchmark": "cruz-castelli-phase2-validation",
+  "benchmark_version": "v1",
+  "benchmark_sha256": "0211c27a21796f5a6837ff92cf1c72f196e447f3aecc44885239c5f77d8c65ea",
+  "expected": 6,
+  "evaluated": 6,
+  "task": "invoice",
+  "model": "local Tesseract Portuguese and English",
+  "config": {
+    "profile": "adaptive",
+    "target": 2400,
+    "orient": true,
+    "deskew": true,
+    "psm": 6
+  },
+  "metrics": {
+    "field_accuracy": {
+      "value": 0.13043478260869565,
+      "numerator": 3,
+      "denominator": 23
+    },
+    "total_accuracy": {
+      "value": 0.0,
+      "numerator": 0,
+      "denominator": 6
+    },
+    "document_complete": {
+      "value": 0.0,
+      "numerator": 0,
+      "denominator": 6
+    },
+    "error_rate": {
+      "value": 0.0,
+      "numerator": 0,
+      "denominator": 6
+    }
+  },
+  "execution": {
+    "requests": 6,
+    "samples": 6,
+    "median_ms": 5791.788955000811,
+    "p95_ms": 11166.000869008712,
+    "p99_ms": null,
+    "tokens": 0,
+    "token_samples": 6,
+    "cost_usd": 0.0,
+    "cost_samples": 6,
+    "stages": [
+      {
+        "operation": "invoice.ocr_and_extraction",
+        "count": 6,
+        "median_ms": 5803.4814675
+      }
+    ]
+  },
+  "gates": [
+    {
+      "metric": "completed",
+      "value": "complete",
+      "limit": "complete",
+      "passed": true,
+      "kind": "status"
+    },
+    {
+      "metric": "coverage",
+      "value": 1.0,
+      "limit": 1,
+      "passed": true,
+      "kind": "minimum"
+    },
+    {
+      "metric": "field_accuracy",
+      "value": 0.13043478260869565,
+      "limit": 0.85,
+      "passed": false,
+      "kind": "minimum"
+    },
+    {
+      "metric": "total_accuracy",
+      "value": 0.0,
+      "limit": 0.95,
+      "passed": false,
+      "kind": "minimum"
+    },
+    {
+      "metric": "document_complete",
+      "value": 0.0,
+      "limit": 0.6,
+      "passed": false,
+      "kind": "minimum"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.0,
+      "limit": 0.01,
+      "passed": true,
+      "kind": "maximum"
+    }
+  ]
+}

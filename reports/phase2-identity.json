@@ -1,0 +1,24 @@
+{
+  "mode": "actual_local_ocr",
+  "partition": "phase2-validation",
+  "cases": 12,
+  "counts": {
+    "vendor": {
+      "unavailable_reference": 7,
+      "missing": 5
+    },
+    "buyer_token": {
+      "unavailable_reference": 5,
+      "missing": 7
+    },
+    "supplier_name_token": {
+      "unavailable_reference": 1,
+      "missing": 11
+    },
+    "seller_address_token": {
+      "unavailable_reference": 1,
+      "missing": 11
+    }
+  },
+  "privacy": "Only outcome counts are serialized. Identity strings and per-run tokens are never written."
+}

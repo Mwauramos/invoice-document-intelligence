@@ -1,0 +1,10 @@
+{
+  "manifest_sha256": "27a3a9d769af0b010a3cad75b3aa5f2e80071f76ab92fec05c54b4ea9ebba0a3",
+  "selected": {
+    "method": "layout",
+    "profile": "threshold",
+    "psm": 6
+  },
+  "selection_metric": "development label-available micro F1",
+  "sample": 36
+}

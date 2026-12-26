@@ -1,0 +1,7 @@
+.private
+.venv
+.git
+__pycache__
+.pytest_cache
+.env
+*.sqlite3*
