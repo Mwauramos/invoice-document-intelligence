@@ -4,11 +4,38 @@
   <meta charset="utf-8">
   <meta name="static-replay" content="true">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light">
   <link rel="icon" href="data:,">
   <title>Invoice Document Intelligence &amp; OCR Evaluation Platform · ZENIK.AI</title>
   <link rel="stylesheet" href="assets/style.css">
   <script defer src="assets/app.js"></script>
+  <script>
+(()=>{
+const root=document.documentElement, os=matchMedia('(prefers-color-scheme: dark)'), key='zenik-display';
+let mode='system';
+try {const saved=localStorage.getItem(key);if(['dark','light'].includes(saved)) mode=saved;} catch {}
+function paint(){root.dataset.theme=mode==='system'?(os.matches?'dark':'light'):mode;}
+paint();
+os.addEventListener('change',paint);
+addEventListener('DOMContentLoaded',()=>{
+ const select=document.querySelector('#display-mode');
+ select.value=mode;
+ select.onchange=()=>{mode=select.value;paint();try{localStorage.setItem(key,mode)}catch{}};
+ const menu=document.querySelector('#menu-toggle');
+ if(menu){
+ const links=document.querySelector('#site-links');
+ function close(){menu.setAttribute('aria-expanded','false');}
+ menu.onclick=()=>menu.setAttribute('aria-expanded',menu.getAttribute('aria-expanded')!=='true');
+ links.addEventListener('click',close);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){close();menu.focus()}});
+ document.addEventListener('click',e=>{if(!menu.contains(e.target)&&!links.contains(e.target))close()});
+ document.querySelectorAll('.filter-btn').forEach(btn=>{
+ btn.setAttribute('aria-pressed',btn.classList.contains('active'));
+ btn.addEventListener('click',()=>document.querySelectorAll('.filter-btn').forEach(b=>b.setAttribute('aria-pressed',b===btn)));
+ });
+ }
+});
+})();
+  </script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -18,7 +45,7 @@
     <div id="mode" class="mode"></div>
   </aside>
   <main>
-    <div class="top"><span>OCR evaluation and review</span><span id="health" aria-live="polite">Connecting</span></div>
+    <div class="top"><select id="display-mode" aria-label="Display theme" title="Display theme"><option value="system">◐ System</option><option value="light">☀ Light</option><option value="dark">☾ Dark</option></select><span>OCR evaluation and review</span><span id="health" aria-live="polite">Connecting</span></div>
     <div id="content" tabindex="-1"></div>
   </main>
 </body>

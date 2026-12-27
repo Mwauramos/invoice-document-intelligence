@@ -1,5 +1,7 @@
 # Invoice Document Intelligence & OCR Evaluation Platform
 
+**[Try interactive demo · sample invoice](https://mwauramos.github.io/invoice-document-intelligence/)** · [Case study](https://mwauramos.github.io/zenik-ai/projects/invoice-document-intelligence/)
+
 A local research workbench for evaluating OCR on photographed invoices and receipts, comparing extracted values with supporting document regions, and recording human review. The interactive demo uses a clearly labelled synthetic fixture and aggregate results from real documents.
 
 ## Measured results

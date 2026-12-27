@@ -8,7 +8,7 @@ const $=id=>document.getElementById(id);
 const labels={document_type:"Document type",reference:"Reference",date:"Invoice date",currency:"Currency",
   subtotal:"Subtotal",tax:"Tax amount",discount:"Discount",shipping:"Additional charges",total:"Total",vendor:"Vendor token",buyer_token:"Buyer token",supplier_name_token:"Supplier name token",seller_address_token:"Supplier address token",
   description:"Description",quantity:"Quantity",unit_price:"Unit price",tax_rate:"Tax rate"};
-const text=name=>labels[name]||String(name).replaceAll("_"," ").replace(/^./,v=>v.toUpperCase());
+const text=name=>labels[name]||String(name).split("_").join(" ").replace(/^./,v=>v.toUpperCase());
 const esc=v=>String(v??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
 const demo=Boolean(document.querySelector('meta[name="static-replay"]'));
 let db={documents:[],counts:{}}, chosen="", current=null, selectedField="", page=1, health={}, reports=[], staticData;
@@ -32,7 +32,7 @@ async function api(path,options){
   if(demo){
     if(!staticData) staticData=fetch("fixture.json").then(res=>{if(!res.ok)throw Error("Fixture unavailable");return res.json();});
     const data=await staticData;
-    if(options||!Object.hasOwn(data,path))throw Error("Read-only demonstration");
+    if(options||!Object.prototype.hasOwnProperty.call(data,path))throw Error("Read-only demonstration");
     return data[path];
   }
   const response=await fetch("./api/"+path,options);
@@ -142,7 +142,7 @@ function evaluation(){
   const profile=reports.find(entry=>entry.report==="dataset-profile.json")?.data;
   const dev=reports.find(entry=>entry.report==="development.json")?.data;
   const integrated=reports.find(entry=>entry.report==="integration.json")?.data;
-  const run=held?.runs.at(-1)?.results;
+  const run=held?.runs.slice(-1)[0]?.results;
   const finalRun=reports.find(entry=>entry.report==="phase2-final.json")?.data;
   const phaseTwo=finalRun?Object.entries(finalRun.results).map(([name,run])=>[
     esc(text(name)),esc(fraction(run.micro_exact)),esc(pct(run.micro_exact)),esc(fraction(run.field_metrics.total.exact)),
@@ -232,7 +232,7 @@ let generation=0;
 async function render(){
   const call=++generation;
   const name=location.hash.slice(1);
-  const active=Object.hasOwn(pages,name)?name:"overview";
+  const active=Object.prototype.hasOwnProperty.call(pages,name)?name:"overview";
   try{
     const list=await api("documents");
     const id=list.documents.some(doc=>doc.id===chosen)?chosen:list.documents[0]?.id||"";
