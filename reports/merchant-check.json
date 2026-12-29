@@ -1,0 +1,20 @@
+{
+  "sha256": "6f88c537f3eaac955e2d1c59d3c269a9e83a30836c92efcd82b0e9d467f814cf",
+  "selected": 60,
+  "distinct_labels": 60,
+  "eligible": 57,
+  "results": {
+    "first_match": {
+      "correct": 34,
+      "emitted": 43
+    },
+    "prioritised": {
+      "correct": 34,
+      "emitted": 37
+    },
+    "reference_text": {
+      "correct": 37,
+      "emitted": 40
+    }
+  }
+}
