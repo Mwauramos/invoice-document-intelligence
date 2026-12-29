@@ -42,3 +42,5 @@ Francisco Cruz and Mauro Castelli's *Dataset of invoices and receipts including 
 ## Additional receipt experiment
 
 [80 Indonesian receipts](docs/receipt-replay.md) yielded 16/76 correct totals and 2/32 correct tax values using an experimental rupiah parser. Portuguese vendor generalisation remains unverified. Human review remains mandatory.
+
+[Follow-up on a separate 94-receipt partition](docs/cord-validation.md) compared two readers. Spatial pairing with RapidOCR matched 67/92 totals and 26/42 tax values. These are Indonesian receipt results only.
