@@ -1,0 +1,31 @@
+{
+  "sha256": "51c65f1788faff392abe2a0b55b023eb23e9be551c509138eaa3a832514224e7",
+  "documents": 80,
+  "start": 20,
+  "stop_exclusive": 100,
+  "tesseract": "tesseract 5.5.0",
+  "metrics": {
+    "total": {
+      "eligible": 76,
+      "layout": {
+        "correct": 0,
+        "emitted": 2
+      },
+      "idr": {
+        "correct": 16,
+        "emitted": 18
+      }
+    },
+    "tax": {
+      "eligible": 32,
+      "layout": {
+        "correct": 0,
+        "emitted": 0
+      },
+      "idr": {
+        "correct": 2,
+        "emitted": 3
+      }
+    }
+  }
+}

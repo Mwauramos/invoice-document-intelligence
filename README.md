@@ -38,3 +38,7 @@ Francisco Cruz and Mauro Castelli's *Dataset of invoices and receipts including 
 ![Actual evaluation dashboard screenshot](visuals/evaluation.png)
 
 [Extraction workspace](visuals/inspector.png) · [Human review queue](visuals/review.png) · [Mobile workspace](visuals/inspector-mobile.png)
+
+## Additional receipt experiment
+
+[80 Indonesian receipts](docs/receipt-replay.md) yielded 16/76 correct totals and 2/32 correct tax values using an experimental rupiah parser. Portuguese vendor generalisation remains unverified. Human review remains mandatory.
